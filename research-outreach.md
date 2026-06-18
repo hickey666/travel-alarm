@@ -31,7 +31,7 @@ Before building it properly, I would like to understand how other people deal wi
 - What do you use now?
 - Has automatic timezone switching ever caused a real mistake?
 
-There is an interactive prototype here: [LANDING PAGE URL]
+There is an interactive prototype here: https://hickey666.github.io/travel-alarm/
 
 I am looking for honest experiences, including reasons this would not be useful.
 
@@ -41,7 +41,7 @@ When you travel across timezones, should an alarm follow your current location o
 
 I am testing a timezone-aware travel alarm and looking for people who have dealt with this in real life. The prototype lets you anchor an alarm to a city and see when it will ring locally.
 
-[LANDING PAGE URL]
+https://hickey666.github.io/travel-alarm/
 
 What is the last reminder or routine that became confusing after a timezone change?
 
@@ -55,7 +55,7 @@ What is the last reminder or routine that became confusing after a timezone chan
 
 目前想先了解真实使用情况：你上一次因为时区弄错闹钟或提醒，是什么时候？
 
-交互原型：[LANDING PAGE URL]
+交互原型：https://hickey666.github.io/travel-alarm/
 
 也欢迎邮件联系：travelalarm.app@gmail.com
 
